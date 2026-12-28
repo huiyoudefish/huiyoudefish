@@ -33,8 +33,8 @@
 
 | 项目 | 实践内容 |
 |---|---|
-| Web / App 自动化测试 | pytest、Selenium、Page Object、Allure、CI；Appium 环境已搭建 · [Gitee](https://gitee.com/fish-of-memories/python-auto-test) |
-| LLM Agent / MCP | 桌面工具接入、批量处理、任务卡与复核交接 |
+| EcoPulse 自动化质量验证与 CI | 旧版8条 UI 通过；AI辅助新版 Windows pytest 14项接口与数据专项通过；新版 UI/CI/EXE 未验 · [旧版自动化代码](https://gitee.com/fish-of-memories/python-auto-test) |
+| Agent/MCP 智能测试助手原型 | 合成接口说明、结构化草稿、人工审核、真实 MCP 工具与证据报告；云端19项测试通过（模型模拟），私有学习候选 |
 | 本地 AI 语音工作流 | TTS / RVC 推理、微调及 CUDA 环境排障 |
 | 《百草镇》早期交互 Demo | AI 辅助实现、原型交付、缺陷记录与回归；历史 Demo 与《土城2.0》分别统计 |
 
